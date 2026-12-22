@@ -1,0 +1,46 @@
+GRAF MARKAZIYLIGI TAHLILCHISI — ISHGA TUSHIRISH
+================================================
+
+1-USUL (eng oson)
+-----------------
+GrafLab-Java papkasini oching va  run.bat  faylini ikki marta bosing.
+Dastur oynasi ochiladi.
+
+
+2-USUL (terminal orqali)
+------------------------
+1) VS Code da:  Terminal -> New Terminal  (yoki Ctrl + `)
+   yoki Windows qidiruvidan "PowerShell" ni oching.
+
+2) Papkaga o'ting (qo'shtirnoq bilan, chunki nomida apostrof bor):
+
+   cd "C:\Users\i7\Downloads\bog'lanish_darajasi_graf\GrafLab-Java"
+
+3) Dasturni ishga tushiring:
+
+   java -jar GrafLab.jar
+
+
+KOD O'ZGARTIRILSA (qayta yig'ish)
+---------------------------------
+   .\build.bat
+   java -jar GrafLab.jar
+
+
+JAVA BORLIGINI TEKSHIRISH
+-------------------------
+   java -version
+   (21 yoki undan yuqori chiqishi kerak)
+
+
+TAQDIMOTDA KO'RSATISH TARTIBI
+-----------------------------
+1) Dastur ochilgach, yuqori o'ngdagi pushti "Namoyish rejimi ->" tugmasini bosing.
+2) "Keyingi ->" tugmasini bosib 9 ta qadamni ko'rsating:
+   graf -> daraja -> betweenness -> Floyd-Warshall -> eng qisqa yo'l ->
+   lambda(u,v) -> barqarorlik -> PageRank -> O'zbekiston yo'l tarmog'i.
+3) "Yopish" ni bosib, o'zingiz sinab ko'rsating:
+   - chapdan namuna tanlab "Yuklash" bosing;
+   - o'ngdagi yashil "Grafni tahlil qilish" tugmasini bosing;
+   - pastdagi bo'limlarni (Floyd-Warshall, Barqarorlik ...) almashtiring;
+   - grafdagi tugunni o'ng tugma bilan bosib "ishdan chiqaring".
